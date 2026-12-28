@@ -128,3 +128,16 @@ jyoti.powar,no,staff,2018-10-29
 
 
 
+Step 4:  check the contractors.csv see who access is over and who still has an account.
+
+CTR-04,Seema Pujari,Sahaj Callcare Services (fictional),Contractor - Call centre agent,GCL-0154,ext.seema.pujari@ghatpath.example,2025-01-01,2026-10-31
+
+CTR-07,Smita Hegde,Sahaj Callcare Services (fictional),Contractor - Call centre agent,GCL-0154,ext.smita.hegde@ghatpath.example,2024-01-01,2026-11-30
+
+CTR-09,Anita Kamat,Sahaj Callcare Services (fictional),Contractor - Call centre agent,GCL-0154,ext.anita.kamat@ghatpath.example,2025-01-01,2026-09-30
+
+CTR-12,Kailas Sawant,Kalpak Infotech (fictional),Contractor - IT vendor engineer,GCL-0188,ext.kailas.sawant@ghatpath.example,2026-07-01,2026-11-15
+
+CTR-13,Vikas Bhosale,Kalpak Infotech (fictional),Contractor - IT vendor engineer,GCL-0188,ext.vikas.bhosale@ghatpath.example,2024-07-01,2027-03-31
+
+CTR-14,Aarti Pawar,Kalpak Infotech (fictional),Contractor - IT vendor engineer,GCL-0133,ext.aarti.pawar@ghatpath.example,2025-04-01,2027-03-31
