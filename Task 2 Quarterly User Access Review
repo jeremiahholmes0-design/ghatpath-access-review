@@ -114,3 +114,17 @@ seema.nadaf,Seema Nadaf,seema.nadaf@ghatpath.example,GCL-0029,user,FALSE,2018-08
 
 vinayak.jagtap,Vinayak Jagtap,vinayak.jagtap@ghatpath.example,GCL-0096,user,FALSE,2023-06-28T09:21:00Z,2026-02-20T13:39:41Z
 
+
+Part 3:Check the vpn of the users see if they are enabled or disabled.
+vpn_accounts.csv
+
+amit.jadhav2,no,staff,2021-02-28
+
+jayesh.sawant,no,staff,2021-03-01
+
+prashant.kore,no,staff,2017-04-28
+
+jyoti.powar,no,staff,2018-10-29
+
+
+
